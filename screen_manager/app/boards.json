@@ -2366,6 +2366,12 @@
   },
   "battery": false,
   "board": "lanbonl8",
+  "camera": {
+   "full": [
+    320,
+    240
+   ]
+  },
   "can_standby": true,
   "catalog": {
    "calibrate": false,
@@ -2376,13 +2382,13 @@
    "order": 34,
    "recommended": false,
    "settings": [],
-   "status": "experimental",
+   "status": "new",
    "touch": "FT63X6"
   },
   "chip": "ESP32",
   "columns": 2,
   "dimmable": true,
-  "dpi": 143,
+  "dpi": 145,
   "esphome": "2026.11.1",
   "features": [],
   "firmware": "0.77.0",
@@ -2392,7 +2398,7 @@
    "icon_home": 25,
    "icon_mini": 18,
    "label": 11,
-   "setpoint": 40,
+   "setpoint": 41,
    "sublabel": 11,
    "sublabel_big": 14,
    "watch_icon": 12,
@@ -2428,6 +2434,12 @@
   ],
   "orientations": {
    "landscape": {
+    "camera": {
+     "full": [
+      320,
+      240
+     ]
+    },
     "columns": 2,
     "height": 240,
     "max": [
@@ -2443,6 +2455,16 @@
     "width": 320
    },
    "portrait": {
+    "camera": {
+     "full": [
+      240,
+      320
+     ],
+     "thumb": [
+      190,
+      107
+     ]
+    },
     "columns": 1,
     "height": 320,
     "max": [
@@ -2475,14 +2497,14 @@
    "title_top": 9
   },
   "spacing": {
-   "circle": 36,
+   "circle": 37,
    "gap": 6,
    "gap_y": 4,
    "margin": 9,
-   "page_bar": 36,
+   "page_bar": 37,
    "radius": 18,
    "tile_pad": 8,
-   "top": 37
+   "top": 38
   },
   "tier": "full",
   "wide_slots": false,
@@ -8314,6 +8336,12 @@
   },
   "battery": false,
   "board": "lanbonl8",
+  "camera": {
+   "full": [
+    320,
+    240
+   ]
+  },
   "can_standby": true,
   "catalog": {
    "calibrate": false,
@@ -8324,13 +8352,13 @@
    "order": 34,
    "recommended": false,
    "settings": [],
-   "status": "experimental",
+   "status": "new",
    "touch": "FT63X6"
   },
   "chip": "ESP32",
   "columns": 2,
   "dimmable": true,
-  "dpi": 143,
+  "dpi": 145,
   "esphome": "2026.11.1",
   "features": [],
   "firmware": "0.77.0",
@@ -8340,7 +8368,7 @@
    "icon_home": 25,
    "icon_mini": 18,
    "label": 11,
-   "setpoint": 40,
+   "setpoint": 41,
    "sublabel": 11,
    "sublabel_big": 14,
    "watch_icon": 12,
@@ -8376,6 +8404,12 @@
   ],
   "orientations": {
    "landscape": {
+    "camera": {
+     "full": [
+      320,
+      240
+     ]
+    },
     "columns": 2,
     "height": 240,
     "max": [
@@ -8391,6 +8425,16 @@
     "width": 320
    },
    "portrait": {
+    "camera": {
+     "full": [
+      240,
+      320
+     ],
+     "thumb": [
+      190,
+      107
+     ]
+    },
     "columns": 1,
     "height": 320,
     "max": [
@@ -8423,14 +8467,14 @@
    "title_top": 9
   },
   "spacing": {
-   "circle": 36,
+   "circle": 37,
    "gap": 6,
    "gap_y": 4,
    "margin": 9,
-   "page_bar": 36,
+   "page_bar": 37,
    "radius": 18,
    "tile_pad": 8,
-   "top": 37
+   "top": 38
   },
   "tier": "full",
   "wide_slots": false,
@@ -10803,6 +10847,12 @@
   },
   "battery": false,
   "board": "lanbonl8",
+  "camera": {
+   "full": [
+    320,
+    240
+   ]
+  },
   "can_standby": true,
   "catalog": {
    "calibrate": false,
@@ -10813,13 +10863,13 @@
    "order": 34,
    "recommended": false,
    "settings": [],
-   "status": "experimental",
+   "status": "new",
    "touch": "FT63X6"
   },
   "chip": "ESP32",
   "columns": 2,
   "dimmable": true,
-  "dpi": 143,
+  "dpi": 145,
   "esphome": "2026.11.1",
   "features": [],
   "firmware": "0.77.0",
@@ -10829,7 +10879,7 @@
    "icon_home": 25,
    "icon_mini": 18,
    "label": 11,
-   "setpoint": 40,
+   "setpoint": 41,
    "sublabel": 11,
    "sublabel_big": 14,
    "watch_icon": 12,
@@ -10865,6 +10915,12 @@
   ],
   "orientations": {
    "landscape": {
+    "camera": {
+     "full": [
+      320,
+      240
+     ]
+    },
     "columns": 2,
     "height": 240,
     "max": [
@@ -10880,6 +10936,16 @@
     "width": 320
    },
    "portrait": {
+    "camera": {
+     "full": [
+      240,
+      320
+     ],
+     "thumb": [
+      190,
+      107
+     ]
+    },
     "columns": 1,
     "height": 320,
     "max": [
@@ -10912,14 +10978,14 @@
    "title_top": 9
   },
   "spacing": {
-   "circle": 36,
+   "circle": 37,
    "gap": 6,
    "gap_y": 4,
    "margin": 9,
-   "page_bar": 36,
+   "page_bar": 37,
    "radius": 18,
    "tile_pad": 8,
-   "top": 37
+   "top": 38
   },
   "tier": "full",
   "wide_slots": false,

@@ -17,12 +17,14 @@
 packages:
   # How every board's firmware is built (ESP-IDF, as ESPHome recommends it).
   build: !include ../hardware/esp-idf.yaml
-  # Every size of the compact look, scaled to DISPLAY_DPI below: the CYD's glass, where that look was drawn.
+  # Every size of the compact look, scaled to DISPLAY_DPI below: about the CYD's glass, where that look was drawn.
   look: !include ../looks/compact.yaml
   # Every icon at the large size too: 8 MB of flash has room for it (features/large-icons.yaml).
   large_icons: !include ../features/large-icons.yaml
   touch: !include ../features/capacitive-touch.yaml
   backlight: !include ../features/backlight.yaml
+  # Camera pictures, covers and the tiles' own pictures, in the PSRAM (features/camera.yaml).
+  camera: !include ../features/camera.yaml
   self_test: !include ../features/self-test.yaml
   # The mood light along the bottom of the switch (the outputs are below).
   led: !include ../features/rgb-led.yaml
@@ -33,11 +35,11 @@ substitutions:
   DEVICE_NAME: "lanbonl8-new"
   DEVICE_FRIENDLY_NAME: "My Lanbon L8"
 
-  # The glass: the panel's own pixels and its density, the CYD's 143 dpi (400 diagonal pixels over 2.8 inches).
-  # TO MEASURE: the visible diagonal of an L8's glass; DISPLAY_DPI is 400 / that diagonal in inches.
+  # The glass: the panel's own pixels and its density, 400 diagonal pixels over the 70 mm (2.76 inch) visible diagonal
+  # measured on an L8.
   PANEL_W: "240"
   PANEL_H: "320"
-  DISPLAY_DPI: "143"
+  DISPLAY_DPI: "145.1"
   # The LVGL angle that lays this panel out lying down (320 x 240). Standing up is a quarter further, 180: the panel
   # sits upside down in the switch (ESPHome's preset mirrors both axes for it), so standing the right way up is half a
   # turn from the panel's own pixels, and LVGL turns it there, never a display transform.

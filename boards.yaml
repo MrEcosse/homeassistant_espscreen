@@ -334,6 +334,6 @@ lanbonl8:
   file: lanbonl8.yaml
   name: Lanbon
   model: L8
-  status: experimental
+  status: new
   # Lanbon's L8 wall switch (any model: L8-HS, -HD, -HB), screen and touch only; its relays differ by model, so a
   # screen's Override YAML names them (docs/LANBONL8.md, "Relays").

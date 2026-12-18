@@ -6,9 +6,11 @@ classic ESP32) with 8 MB of flash and 8 MB of PSRAM, a dimmable backlight, an RG
 model, relays or a dimmer. Many people already run openHASP or ESPHome on it. It has the CYD's resolution and close
 to its glass, but capacitive touch and PSRAM, and it lives in a wall, standing up.
 
-The board is **experimental**: its file is built from ESPHome's own panel preset (`mipi_spi` model `LANBON-L8`),
-devices.esphome.io and openHASP's pin tables, and `esphome config` and a build pass. It has not been tried on glass
-yet. If you have one, [tell others how it went](https://tessera-maxgramser.on-forge.com/community/share?type=installation&board=lanbonl8).
+The board is **new**: its file is built from ESPHome's own panel preset (`mipi_spi` model `LANBON-L8`),
+devices.esphome.io and openHASP's pin tables, and it has been tried on one three-relay L8-HS: the picture stands the
+right way up with the right colours, touch works across the glass, the backlight dims, the mood light shows its three
+colours, the relays switch from an Override YAML, and the lowest free internal memory with a layout was about 155 KB.
+If you have one, [tell others how it went](https://tessera-maxgramser.on-forge.com/community/share?type=installation&board=lanbonl8).
 
 ## Install
 
@@ -29,14 +31,14 @@ The remote package is `packages/lanbonl8.yaml`; the checkout entry is `checkout/
 
 - Standing up (how it hangs): 240 × 320, one column of four cards, each about 39 × 10 mm, as the CYD standing up.
   Two columns are on offer ("Two columns" below). Lying down: 320 × 240, two columns of three, the CYD's grid.
-- The compact look at 143 dpi, the CYD's density, until the L8's visible diagonal has been measured (below).
+- The compact look at 145 dpi (400 diagonal pixels over the 70 mm visible diagonal), close to the CYD's density.
 - Capacitive touch: no calibration wizard. Pages change with a swipe inward from the left or right edge.
 - The backlight is a PWM pin (GPIO5): dimming, standby, night and an alert's flashes.
 - The mood light is the **LED** light in Home Assistant.
 - **No standby key:** GPIO0, the BOOT pin, is the touch panel's I2C clock.
 - 8 MB of flash: no 4 MB flash budget, so the bedside clock draws its own digits.
-- PSRAM is on (a classic ESP32 maps 4 MB of it, in quad mode). Camera pictures are not switched on yet; that waits
-  for a test on glass.
+- PSRAM is on (a classic ESP32 maps 4 MB of it, in quad mode), and with it pictures: covers on the media card, camera
+  pictures and an alert's snapshot (features/camera.yaml). No second frame for a snapshot of the screen itself.
 
 ## Two columns
 
@@ -102,16 +104,11 @@ WS2811 strip of 8 LEDs on GPIO26 instead; such a screen replaces the outputs in 
 | Relays | GPIO12, GPIO14, GPIO27 (by model, above) |
 | Energy pulses (some revisions) | HLW8012 CF on GPIO35; power only, no voltage or current |
 
-## Still to check on a real unit
+## Still to check
 
-- **Which way up.** The panel sits upside down in the switch (ESPHome's preset mirrors both axes). The board file
-  drives the panel unmirrored and has LVGL turn it: standing up is 180°. If the picture stands on its head, that
-  reasoning is wrong.
-- **The touch axes.** Mirrored both ways (`TOUCH_MIRROR_X`, `TOUCH_MIRROR_Y`) to meet the unmirrored panel, since
-  ESPHome's L8 example mirrors the panel and not the touch. Tap the corners on the touch test page.
-- **The colours** (`DISPLAY_INVERT_COLORS`, false as in ESPHome's example) and the colour order.
-- **The density.** Measure the visible diagonal of the glass: `DISPLAY_DPI` is 400 divided by it in inches.
+- **Other models.** Only the three-relay L8-HS has been tried; the L8-HD (dimmer) and L8-HB (boiler) have the same
+  screen, touch and mood light, and their relays are their own Override YAML.
+- **Newer units with a WS2811 mood light** ("Mood light" above).
 - **The SPI clock.** 40 MHz for now; ESPHome's preset runs the panel at 80 MHz.
-- **The mood light's polarity:** lit at a high level, as openHASP's table suggests.
-- The free memory with a full layout (`sensor.<screen>_heap_free`; under 40 KB is too little), and then whether
-  pictures can be switched on with the PSRAM.
+- **Two columns standing up** on the wall ("Two columns" above).
+- **Pictures** (covers, cameras): how quickly they come on a classic ESP32, whose PSRAM is slower than an ESP32-S3's.
